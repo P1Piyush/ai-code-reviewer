@@ -1,0 +1,14 @@
+{
+  "name": "ai-code-reviewer",
+  "version": "1.0.0",
+  "description": "Local AI code reviewer that analyzes your changes before you commit.",
+  "main": "index.js",
+  "bin": {
+    "review": "./index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  }
+}
